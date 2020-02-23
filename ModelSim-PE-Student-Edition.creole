@@ -6,3 +6,9 @@ La versión de estudiante permite hacer todo lo que hace ModelSim pero tiene lim
 
 * Limitación de capacidad: No se pueden usar diseños de mas de 10000 lineas. 
 * Rendimiento mas bajo, 30% menos. 
+
+
+
+Nota importante: 
+
+Cuando envían el mail para descargar ModelSim, hay que rellenar el formulario porque sino al realizar una simulación este se cierra solo.
