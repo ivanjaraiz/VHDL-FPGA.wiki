@@ -24,16 +24,11 @@ El código de la pieza es: xc7a100tcsg324-1. El significado del código es:
 
 
 ***
+
 La arquitectura está formada por el sumador de N bits. 
-`architecture funcional of add_n is
-	signal long_a, long_b, long_carry, long_s: std_logic_vector(n downto 0);
-begin
-	long_a <= '0'&a; long_b <= '0'&b;
-	long_carry <= conv_std_logic_vector(0,n)&c_in;
-	long_s <= long_a + long_b + long_carry;
-	s <= long_s(n-1 downto 0);
-	c_out <= long_s(n);
-end funcional;`
+`architecture funcional of add_n is`
+`	signal long_a, long_b, long_carry, long_s: std_logic_vector(n downto 0);`
+`begin`
+`long_a <= '0'&a; long_b <= '0'&b;`
+Además se añade otra entidad. Para conectar con la placa y poder interactuar con ella. 
 
-
-Además se añade otra entidad. 
