@@ -2,10 +2,10 @@ Este proyecto se realiza en Vivado 2015.4.
 Lo fichero principales que componen el proyecto son:
 
 Descripción hardware de sumador en vhdl  
-* adder.vhd
+* **adder.vhd**
 
 Fichero de restricciones de diseño
-* adder.sdc
+* **adder.sdc**
 
 En este fichero de define lo siguiente: 
 * Que puertos del diseño VHDL con que pines físicos de la FPGA se corresponden. 
