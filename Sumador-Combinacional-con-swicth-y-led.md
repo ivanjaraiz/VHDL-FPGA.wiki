@@ -26,6 +26,11 @@ El código de la pieza es: xc7a100tcsg324-1. El significado del código es:
 
 
 ***
+## Requisitos
+* Vivado 2015.4
+* ModelSim PE Student Edition 10.4a
+* Notepad++
+* git bash for windows. 
 
 ## Explicación del modelado hardware
 
