@@ -54,3 +54,11 @@ En nuestro caso se tiene sw y led. Un ejemplo de conexión sería el siguiente:
 **set_property IOSTANDARD LVCMOS33 [get_ports {sw[0]}]**
 
 Podemos ver que el sw[0] se conecta al pin U9. Y el estandar de corriente es el LVCMOS33
+
+Y los led de salida, un ejemplo de conexión sería el siguiente: 
+
+**##Bank = 34, Pin name = IO_L24P_T3_34, Sch name = LED2**
+
+**set_property PACKAGE_PIN R8 [get_ports {led[2]}]**
+
+**set_property IOSTANDARD LVCMOS33 [get_ports {led[2]}]**
