@@ -40,3 +40,16 @@ Para realizar la conexión entre begin y end dentro de la architecture adder_nex
 * '0' // el carrier de entrada es 0. 
 * led // lo conectamos a dato s de salida
 * open // el carrier de salida lo dejamos abierto. 
+
+## Restricciones de diseño
+
+Normalmente este fichero lo ofrece el fabricante de la placa, porque él es el que sabe que pines de la FPGA a 
+conectado cada cosa.
+
+Observando el fichero se puede ver que las restricciones de reloj están comentadas porque no se usan. 
+En nuestro caso se tiene sw y led. Un ejemplo de conexión sería el siguiente: 
+
+**set_property PACKAGE_PIN U9 [get_ports {sw[0]}]					**
+**set_property IOSTANDARD LVCMOS33 [get_ports {sw[0]}]**
+
+Podemos ver que el sw[0] se conecta al pin U9. Y el estandar de corriente es el LVCMOS33
