@@ -62,3 +62,5 @@ Y los led de salida, un ejemplo de conexión sería el siguiente:
 **set_property PACKAGE_PIN R8 [get_ports {led[2]}]**
 
 **set_property IOSTANDARD LVCMOS33 [get_ports {led[2]}]**
+
+Se puede observar que el led[2] se asigna al pin R8. Y el estandar de corriente es LVCMOS33.
