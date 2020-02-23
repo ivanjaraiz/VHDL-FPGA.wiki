@@ -3,5 +3,21 @@ Lo fichero principales que componen el proyecto son:
 
 Descripción hardware de sumador en vhdl  
 * adder.vhd
-Fichero de restricciones
+
+Fichero de restricciones de diseño
 * adder.sdc
+
+En este fichero de define lo siguiente: 
+* Que puertos del diseño VHDL con que pines físicos de la FPGA se corresponden. 
+* Que pin está el reloj y su frecuencia de trabajo. 
+
+Pero este diseño, al ser un diseño combinacional no se trabaja con reloj. 
+
+Por otro lado, el empaquetado de la FPGA es: csg324
+El código de la pieza es: xc7a100tcsg324-1. El significado del código es: 
+* xc7a:   familia
+* 100:    tamaño (cuanta lógica tiene).
+* csg324: empaquetado (incluye el número de pines del encapsulado, en este caso 324 pines)
+* -1:     grado de velocidad. -3 es la más rápida , luego -2, -2L y por último -1. 
+
+
