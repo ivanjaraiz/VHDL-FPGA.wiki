@@ -49,7 +49,7 @@ conectado cada cosa.
 Observando el fichero se puede ver que las restricciones de reloj están comentadas porque no se usan. 
 En nuestro caso se tiene sw y led. Un ejemplo de conexión sería el siguiente: 
 
-**set_property PACKAGE_PIN U9 [get_ports {sw[0]}]					**
+**set_property PACKAGE_PIN U9 [get_ports {sw[0]}]**
 **set_property IOSTANDARD LVCMOS33 [get_ports {sw[0]}]**
 
 Podemos ver que el sw[0] se conecta al pin U9. Y el estandar de corriente es el LVCMOS33
