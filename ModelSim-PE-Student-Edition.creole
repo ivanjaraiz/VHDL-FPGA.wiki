@@ -12,3 +12,9 @@ La versión de estudiante permite hacer todo lo que hace ModelSim pero tiene lim
 **Nota importante: **
 
 Cuando envían el mail para descargar ModelSim, hay que rellenar el formulario porque sino al realizar una simulación este se cierra solo.
+
+
+Se enviará por mail: 
+student_license.dat
+
+Y se mete en top directory!
