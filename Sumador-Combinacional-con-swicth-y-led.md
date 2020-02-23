@@ -14,7 +14,9 @@ En este fichero de define lo siguiente:
 Pero este diseño, al ser un diseño combinacional no se trabaja con reloj. 
 
 Por otro lado, el empaquetado de la FPGA es: csg324
+
 El código de la pieza es: xc7a100tcsg324-1. El significado del código es: 
+
 * xc7a:   familia
 * 100:    tamaño (cuanta lógica tiene).
 * csg324: empaquetado (incluye el número de pines del encapsulado, en este caso 324 pines)
