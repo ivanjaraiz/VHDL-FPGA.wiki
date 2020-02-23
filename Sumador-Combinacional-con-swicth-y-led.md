@@ -71,3 +71,6 @@ Realizada la síntesis, en Vivado, **Open Elaborated Design** para ver si realme
 ## Generado el Bitsream
 Visualizar donde se han mapeado los recursos en la FPGA. 
 Si se hace zoom se pueden ver los recursos lógicos!! 
+
+## Hardware Manager
+Aquí se debe tener la placa conectada y se programa el device con el fichero.bit
