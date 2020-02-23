@@ -70,3 +70,4 @@ Realizada la síntesis, en Vivado, **Open Elaborated Design** para ver si realme
 
 ## Generado el Bitsream
 Visualizar donde se han mapeado los recursos en la FPGA. 
+Si se hace zoom se pueden ver los recursos lógicos!! 
