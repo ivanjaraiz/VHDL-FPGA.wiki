@@ -23,3 +23,5 @@ El código de la pieza es: xc7a100tcsg324-1. El significado del código es:
 * -1:     grado de velocidad. -3 es la más rápida , luego -2, -2L y por último -1. 
 
 
+***
+
