@@ -35,3 +35,8 @@ Para realizar la conexión entre begin y end dentro de la architecture adder_nex
 
 **add_8 : entity work.add_n(funcional) port map(sw(15 dowbto 8), sw(7 downto 0), '0', led, open);**
 
+* sw(15 dowbto 8) // los conectamos al dato A de entrada
+* sw(7 downto 0) // los conectamos al dato B de entrada
+* '0' // el carrier de entrada es 0. 
+* led // lo conectamos a dato s de salida
+* open // el carrier de salida lo dejamos abierto. 
