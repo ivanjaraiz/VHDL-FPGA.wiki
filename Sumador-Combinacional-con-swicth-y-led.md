@@ -65,5 +65,5 @@ Y los led de salida, un ejemplo de conexión sería el siguiente:
 
 Se puede observar que el led[2] se asigna al pin R8. Y el estandar de corriente es LVCMOS33.
 
-*** Recomendación: **
+## DESPUÉS DE SINTETIZAR
 Realizada la síntesis, en Vivado, **Open Elaborated Design** para ver si realmente se implementa los que se espera. 
