@@ -4,7 +4,7 @@ Este proyecto se realiza en Vivado 2015.4.
 Lo fichero principales que componen el proyecto son:
 
 Descripción hardware de sumador en vhdl  
-* **adder.vhd**
+* **adder.vhd** : [código](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/adder.vhd)
 
 Fichero de restricciones de diseño
 * **adder.sdc**
