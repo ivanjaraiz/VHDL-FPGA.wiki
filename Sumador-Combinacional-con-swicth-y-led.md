@@ -36,6 +36,8 @@ El código de la pieza es: xc7a100tcsg324-1. El significado del código es:
 
 La arquitectura está formada por el sumador de N bits. Además se añade otra entidad para conectar con la placa y poder interactuar con ella. Por un lado, se tiene 16 bits de entrada que irán a los switchs y 8 bits de salida que irán a los leds. Los carries se desprecian. El nombre de la entidad es adder_nexys4. 
 
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/parteSumador.PNG)
+
 Para realizar la conexión entre begin y end dentro de la architecture adder_nexys4 se mete la siguiente instrucción: 
 
 **add_8 : entity work.add_n(funcional) port map(sw(15 dowbto 8), sw(7 downto 0), '0', led, open);**
