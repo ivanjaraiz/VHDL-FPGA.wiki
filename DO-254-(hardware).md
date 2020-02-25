@@ -78,3 +78,7 @@ Dentro de una caja negra existen diferentes dispositivos complejos a nivel hardw
 Alimentación, tarjetas de circuites, montaje (assembly), software and hardware como son los Silicon, es decir, el hardware físico. Sabemos que en DAL-A/B tenemos caja blanca sobre el Silicon, es decir, el hardware complejo donde hay que tener en cuenta todas las entradas y salidas. Tenemos que ver cuales son los test a realizar. Se necesitan procesos para realizar las pruebas al hardware. 
 
 ***
+
+## ¿Qué es el diseño conceptual?
+Para responder a esta pregunta hay que tener en cuenta los requisitos hardware, y el diseño detallado, ya que el diseño conceptual es una relación de ambos, es decir, **HW Rqmts & Detailed Design = Conceptual Design**
+
