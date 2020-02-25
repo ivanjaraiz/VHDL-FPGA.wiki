@@ -29,3 +29,5 @@ Desde aquí podemos ver el modelado vhdl del componente:
 [mux4a1](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/multiplexor_4%20entrada_1_salida.vhd)
 
 * Sistemas secuenciales:
+En un sistema secuencial la salida depende del valor a las entradas pero en un tiempo determinado. En este caso si hay memoria y se tiene en cuentas los instantes anteriores.
+Un sistema típico es FSM,es decir, máquina de estados finita.  
