@@ -41,6 +41,13 @@ La señal de reloj, clk, se utiliza para sincronizar el resto de señales del si
 * Nivel alto/bajo
 
 También se necesita reiniciar el sistema (reset, clear, rst... ). Al reinciar el sistema partimos de un valor conocido. 
- Ejemplo: **Sumador secuencial de 2 bits**
-En este caso se tiene en cuenta el acarreo de entrada y salida. Por lo que se debe almacenar un bit. 
 
+ Ejemplo: **Sumador secuencial de 2 bits**
+
+En este caso se tiene en cuenta el acarreo de entrada y salida. Por lo que se debe almacenar un bit. 
+Además, se necesita una señal de reset, de manera que Cin=0 cuando se pulse reset. 
+
+A continuación se muestras un diagrama de bloques del sistema: 
+
+
+Para ver el código pulsar aquí: 
