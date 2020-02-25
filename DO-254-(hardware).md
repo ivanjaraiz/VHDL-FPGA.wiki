@@ -36,6 +36,17 @@ Para entender el ciclo de vida de un diseño hardware basado en la DO-254 se div
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/cicloVidaHardware.png)
 
+Como se ve en el diagrama el proceso de diseño hardware se divide en cinco bloques, lo cuales se describen a continuación. 
+Es importante destacar que pueden salir requisitos derivados de cada uno de los bloques. 
+
+* En primer lugar se realiza la captura de requisitos. 
+* En segundo lugar se realiza un diseño conceptual, con interfaces hardware. 
+* En tercer lugar el diseño detallado. 
+* En cuarto lugar la implementación. 
+* y por último, la transición a producción (Fiable, consistente.. )
+
+***
+
 
 
   
