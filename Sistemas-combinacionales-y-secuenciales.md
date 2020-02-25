@@ -51,3 +51,4 @@ A continuación se muestras un diagrama de bloques del sistema:
 
 
 Para ver el código pulsar aquí: 
+[contador4bits](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/contador4bits.vhd)
