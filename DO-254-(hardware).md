@@ -1,0 +1,37 @@
+La DO-254 es una importante certificación para sistemas críticos en sector defensa y aviónica. 
+Existen plantillas, planes y checklists para llevarla a cabo. 
+
+Una de las empresas importantes sobre cómo aplicar la DO-254 es Afuzion. 
+Por otro lado, HDL Design House es una compañía capacitada para la certificación en hardware complejo como son FPGAs, SoC, ect. Además es una compañía abalada por ARM. Tiene centros en Serbia y Crecia. 
+ 
+# SOBRE DO-254: 
+1. DAL C en DO-254 es similar a DAL C in DO-178C. 
+Mucha gente piensa que la DO-254 es una copia de la DO-178C. True. 
+
+2. DO-330 (una de las cuadro herramientas importantes) Tool Qual debe ser usado para DO-254. 
+
+3. DAL A CEH (Complex Electronic Hardware) development is sobre el 10% mas cara que DAL B.
+ 
+4. DO-254 provee una definición concisa de "Complejo" vs "Simple".
+ 
+5. El testeo hardware por la DO-254 se debe repetir para el test de Sistema. 
+
+6. La sintesís hardware y el place/route tools (partes muy importantes sobre el desarrollo hardware) esta normalmente cualificado. 
+
+***
+
+Título Oficial: Guía de diseño seguro para hardware electrónico en avión.  
+*Diferente a DO-178, no especifica los criterios de los 71 objetivos, pero 
+   * DAL A/B = WhiteBox  
+   * DAL C/D = Black-box
+* No hay una receta clara, es decir, se sugiere lo que hacer, pero no cómo. 
+* Parte del ecosistema de desarrollo de aviónica inclue ARP-4754A&4741. 
+* Via plans/checklists
+
+***
+
+
+
+
+
+  
