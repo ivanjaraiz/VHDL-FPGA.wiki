@@ -11,4 +11,9 @@ Se tienen dos dígitos de dos bits cada uno, y el resultado se muestra en tres b
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/TablaVerdad2numeros_dosBits.PNG)
 
+
+Ejemplo2: **multiplexor 4 a 1**
+
+[mux4a1](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/multiplexor_4%20entrada_1_salida.vhd)
+
 * Sistemas secuenciales:
