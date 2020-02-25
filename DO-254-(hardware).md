@@ -47,3 +47,5 @@ Es importante destacar que pueden salir requisitos derivados de cada uno de los 
 
 ***
 Reference al ecosistema de desarrollo en aviónica se muestra el siguiente diagrama de bloques: 
+
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/EcosistemaAvionica.png)
