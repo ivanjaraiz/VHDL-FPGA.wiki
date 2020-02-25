@@ -46,6 +46,7 @@ Para realizar la conexión, dentro de la arquitectura adder_nexys4 se genera la 
 **add_8 : entity work.add_n(funcional) port map(sw(15 dowbto 8), sw(7 downto 0), '0', led, open);**
 
 Para como se relaciona la entidad con los pines de la FPGA asignados a los leds y switches, se muestra la entidad: 
+
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/entidadSumadorCombinacional.PNG)
 
 * sw(15 dowbto 8) // los conectamos al dato A de entrada
