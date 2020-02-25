@@ -25,7 +25,7 @@ A continuación se muestra un diagrama de bloques:
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/Mux4a1.jpeg)
 
-desde aquí podemos ver el modelado vhdl del componente: 
+Desde aquí podemos ver el modelado vhdl del componente: 
 [mux4a1](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/multiplexor_4%20entrada_1_salida.vhd)
 
 * Sistemas secuenciales:
