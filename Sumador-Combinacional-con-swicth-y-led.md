@@ -93,6 +93,8 @@ Se puede observar el diseño generado por la herramienta después de la síntesi
 ## Mapeo de recursos en la FPGA: 
 Inicialmente la herramienta posiciona el diseño en los recursos de la FPGA. La implementación de los recursos en la FPGA deben estar cerca unos de otros por temas integridad de señal. 
 
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/Mapeo%20de%20recursos.PNG)
+
 ## Generado el Bitstream
 Visualizar donde se han mapeado los recursos en la FPGA. 
 Si se hace zoom se pueden ver los recursos lógicos!! 
