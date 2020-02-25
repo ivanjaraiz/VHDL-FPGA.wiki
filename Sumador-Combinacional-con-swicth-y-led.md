@@ -7,7 +7,7 @@ Descripción hardware de sumador en vhdl
 * **adder.vhd** : [código](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/adder.vhd)
 
 Fichero de restricciones de diseño
-* **adder.sdc**
+* **adder.sdc** : [código](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/adder.sdc)
 
 En este fichero de define lo siguiente: 
 * Que puertos del diseño VHDL con que pines físicos de la FPGA se corresponden. 
