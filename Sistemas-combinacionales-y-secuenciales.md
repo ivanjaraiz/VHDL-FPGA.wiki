@@ -32,3 +32,15 @@ Desde aquí podemos ver el modelado vhdl del componente:
 * Sistemas secuenciales:
 En un sistema secuencial la salida depende del valor a las entradas pero en un tiempo determinado. En este caso si hay memoria y se tiene en cuentas los instantes anteriores.
 Un sistema típico es FSM,es decir, máquina de estados finita.  
+
+La señal de reloj, clk, se utiliza para sincronizar el resto de señales del sistema. Características importantes de esta señal son: 
+* Flanco de subida
+* Flanco de bajada
+* Ciclo de reloj. 
+* Pulso de nivel alto/bajo. 
+* Nivel alto/bajo
+
+También se necesita reiniciar el sistema (reset, clear, rst... ). Al reinciar el sistema partimos de un valor conocido. 
+ Ejemplo: **Sumador secuencial de 2 bits**
+En este caso se tiene en cuenta el acarreo de entrada y salida. Por lo que se debe almacenar un bit. 
+
