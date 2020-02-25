@@ -60,5 +60,6 @@ Por otro lado, tenemos ARP4754, que no lleva a la siguiente preguntas:
 
 Este sistema tendra un software (DO-178C) y un hardware DO-254 dentro del sistema.  
 
-Es importante destacar, los feedback loop necesarios. 
+Es importante destacar, los feedback loop necesarios. Lo cuales se marcan en rojo a continuación: 
  
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/feedback.png)
