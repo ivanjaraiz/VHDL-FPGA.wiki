@@ -89,5 +89,7 @@ Es importante decir que se necesitan los requisitos para realizar el diseño. Lo
 
 
 
+https://www.youtube.com/watch?v=Xd_8YHKpWvQ
 
+17:42 / 1:02:37
  
