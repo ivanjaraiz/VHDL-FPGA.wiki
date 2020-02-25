@@ -14,8 +14,18 @@ Se tienen dos dígitos de dos bits cada uno, y el resultado se muestra en tres b
 
 Ejemplo2: **multiplexor 4 a 1**
 
+La primera pregunta que nos podemos hacer es  ¿Qué es un multiplexor?
+En electrónica digital un multiplexor equivale a un conmutador. Este consta de los siguientes interfaces: 
+* 4 entradas de datos. 
+* 1 entrada de selección de dos bits. 
+* 1 entrada de habilitación. 
+* 1 salida 
+
+A continuación se muestra un diagrama de bloques: 
+
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/Mux4a1.jpeg)
 
+desde aquí podemos ver el modelado vhdl del componente: 
 [mux4a1](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/multiplexor_4%20entrada_1_salida.vhd)
 
 * Sistemas secuenciales:
