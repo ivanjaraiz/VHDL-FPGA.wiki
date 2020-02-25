@@ -49,6 +49,6 @@ Además, se necesita una señal de reset, de manera que Cin=0 cuando se pulse re
 
 A continuación se muestras un diagrama de bloques del sistema: 
 
-
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/contador4bits.png)
 Para ver el código pulsar aquí: 
 [contador4bits](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/contador4bits.vhd)
