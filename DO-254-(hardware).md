@@ -34,7 +34,7 @@ Título Oficial: Guía de diseño seguro para hardware electrónico en avión.
 
 Para entender el ciclo de vida de un diseño hardware basado en la DO-254 se divide en varias secciones, las cuales se muestras a continuación. 
 
-
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/cicloVidaHardware.png)
 
 
 
