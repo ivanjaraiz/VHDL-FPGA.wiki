@@ -82,3 +82,4 @@ Alimentación, tarjetas de circuites, montaje (assembly), software and hardware 
 ## ¿Qué es el diseño conceptual?
 Para responder a esta pregunta hay que tener en cuenta los requisitos hardware, y el diseño detallado, ya que el diseño conceptual es una relación de ambos, es decir, **HW Rqmts & Detailed Design = Conceptual Design**
 
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/dise%C3%B1o_conceptual.png)
