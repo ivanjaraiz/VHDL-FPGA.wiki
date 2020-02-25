@@ -40,9 +40,11 @@ En la implementación de la arquitectura, lo que corresponde al sumador es lo si
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/parteSumador.PNG)
 
-Para realizar la conexión entre begin y end dentro de la architecture adder_nexys4 se mete la siguiente instrucción: 
+Para poder interacturar con la placa, es necesario conectar los puertos de la entidad con los elementos externos de la FPGA a través del fichero de restricciones. 
+Para realizar la conexión, dentro de la arquitectura adder_nexys4 se genera la siguiente isntrucción: 
 
 **add_8 : entity work.add_n(funcional) port map(sw(15 dowbto 8), sw(7 downto 0), '0', led, open);**
+
 
 * sw(15 dowbto 8) // los conectamos al dato A de entrada
 * sw(7 downto 0) // los conectamos al dato B de entrada
