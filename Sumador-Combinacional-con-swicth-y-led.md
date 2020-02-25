@@ -86,6 +86,10 @@ Es importante destacar que como es un circuito combinacional el reloj no se nece
 ## Después de sintetizar
 Realizada la síntesis, en Vivado, **Open Elaborated Design** para ver si realmente se implementa los que se espera. 
 
+Se puede observar el diseño generado por la herramienta después de la síntesis: 
+
+ ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/dise%C3%B1o_elaborado_sumador.PNG)
+
 ## Generado el Bitsream
 Visualizar donde se han mapeado los recursos en la FPGA. 
 Si se hace zoom se pueden ver los recursos lógicos!! 
