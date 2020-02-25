@@ -63,3 +63,6 @@ Este sistema tendra un software (DO-178C) y un hardware DO-254 dentro del sistem
 Es importante destacar, los feedback loop necesarios. Lo cuales se marcan en rojo a continuación: 
  
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/feedback.png)
+
+Es importante destacar que después de una implementación software o hardware es necesario realizar evaluaciónes de seguridad para tener calidad, fiabilidad una buena integración del sistema y para ser honestos cumplir con el desarrollo del ecosistema. 
+
