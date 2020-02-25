@@ -74,3 +74,7 @@ Es importante destacar que después de una implementación software o hardware e
 Dentro de una caja negra existen diferentes dispositivos complejos a nivel hardware y software. Respecto al nivel hardware se pueden dividir en dispositivos lógicos programables (PLD), ASIC, y FPGAs. Respecto a la parte software están lo procesadores donde se incluye los BSP, RTOS, AppSW, Drivers, MAth.. Dependiendo de la parte en cuestión se aplica la DO-254 o la DO-178C.
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/Scope_Do-254.png)
+
+Alimentación, tarjetas de circuites, montaje (assembly), software and hardware como son los Silicon, es decir, el hardware físico. Sabemos que en DAL-A/B tenemos caja blanca sobre el Silicon, es decir, el hardware complejo donde hay que tener en cuenta todas las entradas y salidas. Tenemos que ver cuales son los test a realizar. Se necesitan procesos para realizar las pruebas al hardware. 
+
+***
