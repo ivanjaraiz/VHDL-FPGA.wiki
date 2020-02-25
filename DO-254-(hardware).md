@@ -49,3 +49,16 @@ Es importante destacar que pueden salir requisitos derivados de cada uno de los 
 Reference al ecosistema de desarrollo en aviónica se muestra el siguiente diagrama de bloques: 
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/EcosistemaAvionica.png)
+
+Tenemos la arquitectura, en ella debemos preguntarnos: 
+¿cuanta redundancia tenemos?
+¿Cuanto hardware tenemos para monitorizar?
+Es importante revisar todos los aspectos relacionados con la fiabilidad en niveles críticos. Tenemos diferentes niveles como son A, B, C ,D depedientes de la probabilidad de fallo. 
+
+Por otro lado, tenemos ARP4754, que no lleva a la siguiente preguntas: 
+¿Cúal es el sistema realizado? Lo que sería la caja negra. 
+
+Este sistema tendra un software (DO-178C) y un hardware DO-254 dentro del sistema.  
+
+Es importante destacar, los feedback loop necesarios. 
+ 
