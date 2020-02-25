@@ -49,7 +49,7 @@ Para como se relaciona la entidad con los pines de la FPGA asignados a los leds 
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/entidadSumadorCombinacional.PNG)
 
-La puertos de entrada serán los switches de la placa y los puertos de salida serán los leds de la placa. La relación es la siguiente: 
+Los puertos de entrada serán los switches de la placa y los puertos de salida serán los leds de la placa. La relación es la siguiente: 
 
 * sw(15 dowbto 8) // los conectamos al dato A de entrada
 * sw(7 downto 0) // los conectamos al dato B de entrada
