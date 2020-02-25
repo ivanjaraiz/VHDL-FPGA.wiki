@@ -81,6 +81,8 @@ Y los led de salida, un ejemplo de conexión sería el siguiente:
 
 Se puede observar que el led[2] se asigna al pin R8. Y el estandar de corriente es LVCMOS33.
 
+Es importante destacar que como es un circuito combinacional el reloj no se necesita, por lo que se deja comentado. 
+
 ## Después de sintetizar
 Realizada la síntesis, en Vivado, **Open Elaborated Design** para ver si realmente se implementa los que se espera. 
 
