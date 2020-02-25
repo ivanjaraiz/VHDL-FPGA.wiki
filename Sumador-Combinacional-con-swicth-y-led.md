@@ -35,6 +35,7 @@ El código de la pieza es: xc7a100tcsg324-1. El significado del código es:
 ## Explicación del modelado hardware
 
 La arquitectura está formada por el sumador de N bits. Además se añade otra entidad para conectar con la placa y poder interactuar con ella. Por un lado, se tiene 16 bits de entrada que irán a los switchs y 8 bits de salida que irán a los leds. Los carries se desprecian. El nombre de la entidad es adder_nexys4. 
+
 En la implementación de la arquitectura, lo que corresponde al sumador es lo siguiente: 
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/parteSumador.PNG)
