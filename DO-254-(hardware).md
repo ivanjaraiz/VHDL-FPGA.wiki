@@ -30,6 +30,10 @@ Título Oficial: Guía de diseño seguro para hardware electrónico en avión.
 
 ***
 
+## Ciclo de vida de diseño hardware DO-254
+
+Para entender el ciclo de vida de un diseño hardware basado en la DO-254 se divide en varias secciones, las cuales se muestras a continuación. 
+
 
 
 
