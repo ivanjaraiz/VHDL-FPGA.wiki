@@ -131,7 +131,8 @@ Inicialmente hay una fase de planificación, la cual se divide en:
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/procesos_clave_do254.png)
 
-Ejemplo: Revisión de lógica "Criterios de transición". 
+
+**Ejemplo: Revisión de lógica "Criterios de transición". **
 
 1. Código fuente de lógica (vhdl, verilog) (Vivado, Quartus)
 2. Checklist de revisión de lógica (testbench y herramientas.. ) (ModelSim, ghdl, Vivado Simulator)
@@ -144,5 +145,42 @@ Ejemplo: Revisión de lógica "Criterios de transición".
 
 1. Checklist completada
 2. Acciones en items&Defects. 
+
+
+***
+## Pirámide de verificación
+
+* Análisis     (+)
+* Test       (++)
+* Revisiones (+++)
+
+De manera que se tiene: 
+
+Verificación = Revisión + Tests&Análisis
+
+***
+
+**¿Qué se revisa?**
+
+* Planes y Estandares. 
+* Requisitos. 
+* Diseño Conceptual y Detallado. 
+* Lógica
+* Test/Resultados. 
+* Trazabilidad. 
+* Reporte de problemas y correciones. 
+* Ect. 
+
+***
+
+¿Que se testea?
+
+* Implementación vs Especificación. 
+  - Requisitos. 
+  - Hardware CEH Logic (DAL A & DAL B). En estas certificaciones se prueba todo. 
+
+
+
+
 
 
