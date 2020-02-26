@@ -24,8 +24,17 @@ La transiciones de estado depende del la entradas correspondientes. La salida de
 
 **Detector de secuencia 011 con dos procesos**
 
+El detector de secuencia recibe una entrada de datos X, que es la que se evalua si cumple o no la secuencia que estamos buscando. Cuando se cumpla, la salida se activa. Además tenemos como entradas una señal de sincronización y una señal de reset para colocarse en el instante inicial o estado conocido. 
+
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/Detector_Secuencia_011.png)
 
+Para la implementación se usará una máquina de estados, con estados S0, S1 y S2. Cuando esta inicia, se hace reset, arranca en el estado 0. Y cuando vienen entrada, dependiendo del valor se queda en estado S0 o pasa a estado S1. 
+
+* Si la entrada X vale '0' del estado S0 pasa al estado S1 y la salida vale '0' (transición 0/0). Si estando en el estado S0 recibe en X un '1' se queda en el estado S0 y la salida vale '0'. 
+
+* Si está el estado S1 y recibe desde X un '0' se queda en el mismo estado, y la salida vale '0'. Si recibe en la entrada X un '1' pasa al estado S2 y la salida vale '0'. 
+
+* Si está en el estado S2 y recibe entrada X '0' pasa al estado S1 y la salida vale '0'. Y si está en el estado S2 y recibe entrada '1' acaba de detectar la secuencia, entonces genera un valor de salida Y '1', notificando que ha detectado la secuencia y pasa al estado inicial S0. 
 
 
 
