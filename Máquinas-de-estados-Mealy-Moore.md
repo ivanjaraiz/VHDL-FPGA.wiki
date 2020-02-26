@@ -37,6 +37,5 @@ Para la implementación se usará una máquina de estados, con estados S0, S1 y 
 * Si está en el estado S2 y recibe entrada X '0' pasa al estado S1 y la salida vale '0'. Y si está en el estado S2 y recibe entrada '1' acaba de detectar la secuencia, entonces genera un valor de salida Y '1', notificando que ha detectado la secuencia y pasa al estado inicial S0. 
 
 
-
-
+El código VHDL que tiene dos procesos, se encargará, por una parte de la actualización del estado, que es el proceso asociado a los cambios de estado y relacionados con la memoria (registro). 
 
