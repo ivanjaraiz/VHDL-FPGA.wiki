@@ -126,7 +126,23 @@ Inicialmente hay una fase de planificación, la cual se divide en:
 ***
 **Tres procesos clave DO-254**
 * Procesos de planificación (Inicial). 
-* Procesos de desarrollo (después de la planificación). 
-* Procesos de correcciones (continuos a través del proceso). 
+* Procesos de desarrollo (después de la planificación). diseño conceptual, diseño detallado, implementación. 
+* Procesos de correcciones (continuos a través del proceso). Validación, verificación. 
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/procesos_clave_do254.png)
+
+Ejemplo: Revisión de lógica "Criterios de transición". 
+
+1. Código fuente de lógica (vhdl, verilog) (Vivado, Quartus)
+2. Checklist de revisión de lógica (testbench y herramientas.. ) (ModelSim, ghdl, Vivado Simulator)
+3. Lógica estandar. (Síntesis)
+4. Diseño hardware. (References Design Xilinx en Doc.Navigator and others..)
+5. Requisitos hardware.(IBM Rationals DOORs)
+6. Matriz de trazabilidad de requisitos. (excel en Sa..)
+
+**TRANSICIÓN**
+
+1. Checklist completada
+2. Acciones en items&Defects. 
+
+
