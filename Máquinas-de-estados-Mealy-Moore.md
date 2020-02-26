@@ -9,9 +9,15 @@ Una máquina de estados esta formada por tres elementos fundamentales:
 * Un circuito combinacional, que genera las salidas de la FSM. 
 
 Las máquinas de estados finitos se clasifican en: 
-* Máquinas de Mealy. (General)
-* Máquinas de Moore. (Mas particular)
+* Máquinas de Mealy. (General) : La salida depende del estado actual y de la entrada. 
+ Dos señales fundamentales son el clk y reset. 
 
+Ejemplo: 
+Se tiene un estado Sx y un estado Sy, y asociado a ellos se tiene una transición Entrada/Salida.
+**El estado Sx se pasa al estado Sy cuando cambia la entrada. Y cuando cambie la entrada se genera una nueva salida.   **
+Entonces, la parte importante de esta máquina es que** la salida depende del estado actual y de la entrada**, es decir, la entrada depende directamente de la próxima salida. 
+
+* Máquinas de Moore. (Mas particular): 
 
 
 
