@@ -15,9 +15,12 @@ Las máquinas de estados finitos se clasifican en:
 Ejemplo: 
 Se tiene un estado Sx y un estado Sy, y asociado a ellos se tiene una transición Entrada/Salida.
 **El estado Sx se pasa al estado Sy cuando cambia la entrada. Y cuando cambie la entrada se genera una nueva salida.   **
-Entonces, la parte importante de esta máquina es que** la salida depende del estado actual y de la entrada**, es decir, la entrada depende directamente de la próxima salida. 
+Entonces, la parte importante de esta máquina es que **la salida depende del estado actual y de la entrada**, es decir, la entrada depende directamente de la próxima salida. 
 
-* Máquinas de Moore. (Mas particular): 
+* Máquinas de Moore. (Mas particular): No existe la conexión directa entre la entrada y la salida. Es decir, la salida depende exclusivamente de estado presente de la máquina. Obviamente de manera indirecta si depende de la entrada, pero no de manera directa 
+
+En esta máquina el estado Sx le corresponde la salida Zx, porque la salida depende exclusivamente del estado. 
+La transiciones de estado depende del la entradas correspondientes. La salida depende exclusivamente del estado actual. 
 
 
 
