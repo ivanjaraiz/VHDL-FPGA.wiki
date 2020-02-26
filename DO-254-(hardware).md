@@ -95,13 +95,26 @@ Para la evaluación de procesos en DO-254 tener en cuenta dos cosas:
 La Ruta para realizar la ingeniería optima con DO-254 es la siguiente: 
 
 Inicialmente hay una fase de planificación, la cual se divide en: 
-1. Evaluación de seguridad y Requisitos. 
+1. Evaluación de seguridad y Requisitos.
 2. Inicialización de QA/PA.
-3. Requisitos de Sistema.  (IBM Rationals DOORs) 
+3. Requisitos de Sistema.  (IBM Rationals DOORs) BlackBox  4751,4754
 4. Planes de desarrollo, Standards , checklist. 
-5. Desarrollo de trazabilidad (TRAC software)
-6. Implementación CM
+5. Desarrollo de trazabilidad (TRAC software) (Requisitos de seguridad, de sistema)
+6. Implementación CM (Congiguration Managment)
 
 **7. SOI#1**
 
+8. HW Rqmts --- Verificación&Validación
+9. Diseño Conceptual --- Verificación&Validación 
+10. Detalles de diseño --- Verificación&Validación
+11. Código & Lógica --- Verificación&Validación
 
+**12. SOI#2**
+13. Integración --- Verificación&Validación. 
+
+**14. SOI#3**
+15. Revisión de conformidad. 
+
+**16. SOI#4**
+
+16. Certificación. 
