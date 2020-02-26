@@ -41,3 +41,5 @@ El código VHDL que tiene dos procesos, se encargará, por una parte de la actua
 
 A continuación se muestra el diagrama conceptual de la máquina: 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/MapaConceptual_MaquinaMealy.png)
+
+A continuación el código vhdl: [Detector_Secuencia_mealy](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/detector_secuencia_011_mealy.vhd)
