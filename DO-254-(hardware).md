@@ -129,3 +129,4 @@ Inicialmente hay una fase de planificación, la cual se divide en:
 * Procesos de desarrollo (después de la planificación). 
 * Procesos de correcciones (continuos a través del proceso). 
 
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/procesos_clave_do254.png)
