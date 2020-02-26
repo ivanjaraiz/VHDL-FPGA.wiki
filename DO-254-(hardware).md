@@ -111,9 +111,11 @@ Inicialmente hay una fase de planificación, la cual se divide en:
 11. Código & Lógica --- Verificación&Validación
 
 **12. SOI#2**
+
 13. Integración --- Verificación&Validación. 
 
 **14. SOI#3**
+
 15. Revisión de conformidad. 
 
 **16. SOI#4**
