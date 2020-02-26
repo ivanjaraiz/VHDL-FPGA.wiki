@@ -173,7 +173,7 @@ Verificación = Revisión + Tests&Análisis
 
 ***
 
-¿Que se testea?
+**¿Que se testea?**
 
 * Implementación vs Especificación. 
   - Requisitos. 
