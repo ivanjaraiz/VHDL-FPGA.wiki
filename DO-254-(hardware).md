@@ -92,7 +92,8 @@ Para la evaluación de procesos en DO-254 tener en cuenta dos cosas:
 * Asegurar que los proyectos cumplen los Plans, Standards, Checklist con DO-254. 
 
 ***
-La Ruta para realizar la ingeniería optima con DO-254 es la siguiente: 
+
+## La Ruta para realizar la ingeniería optima con DO-254
 
 Inicialmente hay una fase de planificación, la cual se divide en: 
 1. Evaluación de seguridad y Requisitos.
@@ -117,4 +118,4 @@ Inicialmente hay una fase de planificación, la cual se divide en:
 
 **16. SOI#4**
 
-16. Certificación. 
+17. Certificación. 
