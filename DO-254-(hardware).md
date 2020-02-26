@@ -87,9 +87,8 @@ Para responder a esta pregunta hay que tener en cuenta los requisitos hardware, 
 Se necesita revisar los requisitos, diseño , concepto y detalles del diseño.
 Es importante decir que se necesitan los requisitos para realizar el diseño. Los requisitos son los inputs del proceso. 
 
+Para la evaluación de procesos en DO-254 tener en cuenta dos cosas: 
+* Asegurar que los ingenieros tengan Plans, Standards, Checklist correctas. 
+* Asegurar que los proyectos cumplen los Plans, Standards, Checklist con DO-254. 
 
 
-https://www.youtube.com/watch?v=Xd_8YHKpWvQ
-
-17:42 / 1:02:37
- 
