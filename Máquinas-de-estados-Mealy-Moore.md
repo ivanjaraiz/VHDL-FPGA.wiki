@@ -22,7 +22,9 @@ Entonces, la parte importante de esta máquina es que **la salida depende del es
 En esta máquina el estado Sx le corresponde la salida Zx, porque la salida depende exclusivamente del estado. 
 La transiciones de estado depende del la entradas correspondientes. La salida depende exclusivamente del estado actual. 
 
+**Detector de secuencia 001 con dos procesos**
 
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/Detector_Secuencia_011.png)
 
 
 
