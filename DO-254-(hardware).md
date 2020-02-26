@@ -179,6 +179,9 @@ Verificación = Revisión + Tests&Análisis
   - Requisitos. 
   - Hardware CEH Logic (DAL A & DAL B). En estas certificaciones se prueba todo. 
 
+***
+
+**Mejores prácticas y verificación DO-254 **
 
 
 
