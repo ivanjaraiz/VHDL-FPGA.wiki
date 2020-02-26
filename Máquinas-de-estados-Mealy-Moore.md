@@ -39,3 +39,5 @@ Para la implementación se usará una máquina de estados, con estados S0, S1 y 
 
 El código VHDL que tiene dos procesos, se encargará, por una parte de la actualización del estado, que es el proceso asociado a los cambios de estado y relacionados con la memoria (registro). 
 
+A continuación se muestra el diagrama conceptual de la máquina: 
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/MapaConceptual_MaquinaMealy.png)
