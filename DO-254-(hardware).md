@@ -121,3 +121,11 @@ Inicialmente hay una fase de planificación, la cual se divide en:
 **16. SOI#4**
 
 17. Certificación. 
+
+
+***
+**Tres procesos clave DO-254**
+* Procesos de planificación (Inicial). 
+* Procesos de desarrollo (después de la planificación). 
+* Procesos de correcciones (continuos a través del proceso). 
+
