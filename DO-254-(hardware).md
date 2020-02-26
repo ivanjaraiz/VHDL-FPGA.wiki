@@ -91,4 +91,15 @@ Para la evaluación de procesos en DO-254 tener en cuenta dos cosas:
 * Asegurar que los ingenieros tengan Plans, Standards, Checklist correctas. 
 * Asegurar que los proyectos cumplen los Plans, Standards, Checklist con DO-254. 
 
+***
+La Ruta para realizar la ingeniería optima con DO-254 es la siguiente: 
+Inicialmente hay una fase de planificación, la cual se divide en: 
+1. Evaluación de seguridad y Requisitos. 
+2. Inicialización de QA/PA.
+3. Requisitos de Sistema.  (IBM Rationals DOORs) 
+4. Planes de desarrollo, Standards , checklist. 
+5. Desarrollo de trazabilidad (TRAC software)
+6. Implementación CM
+**7. SOI#1**
+
 
