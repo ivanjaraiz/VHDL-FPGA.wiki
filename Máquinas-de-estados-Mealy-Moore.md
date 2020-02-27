@@ -50,3 +50,5 @@ A continuación el código vhdl: [Detector_Secuencia_mealy](https://github.com/i
 
 En este caso la máquina se implementa con 3 procesos. 
 Por un lado, se tiene el diagrama de estados de la máquina del detector de secuencia, a continuación se muestra: 
+
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/DetectorDeSecuenciaMaquiaMoore.PNG)
