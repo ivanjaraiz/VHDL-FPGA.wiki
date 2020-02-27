@@ -52,3 +52,18 @@ En este caso la máquina se implementa con 3 procesos.
 Por un lado, se tiene el diagrama de estados de la máquina del detector de secuencia, a continuación se muestra: 
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/DetectorDeSecuenciaMaquiaMoore.PNG)
+
+Los estados tienen asociada directamente la salida al estado y las transiciones dependen del valor de la entrada. 
+En este caso, se tiene un estado más, luego se modela adecuadamente dentro del código vhdl. 
+
+La entidad es la misma que en caso de la máquina de mealy, tiene misma entradas y salidas. 
+
+Se tienen tres procesos: 
+* El primer proceso es síncrono, depende de clk y reset. 
+* El segundo proceso depende de la entrada y el estado presente. 
+* El tercer proceso depende, exclusivamente del estado presente. 
+
+Se declara un tipo enumerado llamado estados, que contiene S0, S1, S2 y S3. 
+La señales ns, ps se declaran igual. 
+
+La implementación se adjunta aquí: 
