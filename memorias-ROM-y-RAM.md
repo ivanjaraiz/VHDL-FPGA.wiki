@@ -34,3 +34,12 @@ Una memoria tiene 'p' palabras de ancho 'm' y cada una de ellas contiene una col
 Importante destacar que la lectura de la ROM es combinacional, es decir, no depende del reloj.  
 
 [Implementacion_ROM](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/ROM_memory.vhd)
+
+
+***
+## MEMORIA RAM
+Existen memorias RAM de doble puerto.
+
+Las memorias RAM no tienen reset!
+
+En la implementación que se hace la memoria es síncrona, es decir, con el flanco de subida de la señal de reloj se pone el dato. La lectura es Asíncrona, es decir, se lee nada más poner la dirección en el puerto de direcciones. 
