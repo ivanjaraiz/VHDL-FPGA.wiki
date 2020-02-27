@@ -25,3 +25,5 @@ En vhdl se hace asi:
 **Type memoria is array (0 to p-1) of std_logic_vector (m-1 downto 0);**
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/memoria.PNG)
+
+Una memoria tiene 'p' palabras de ancho 'm' y cada una de ellas contiene una colección de '0' y '1'
