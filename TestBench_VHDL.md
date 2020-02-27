@@ -26,6 +26,8 @@ señales.  Estas señales son del mismo tipo que los puerto de la ALU.
 Marcamos unos valores de 8 bits para sumar, y con la señal op le vamos marcando la operación a realizar. 
 **Este tipo de TEST se puede usar para Módulos auxiliares. **
 
+[implementacion_test_ALU](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/Test_ALU_8bits.vhd)
+
 
 Ejemplo:  TEST de sistema secuencial,  
 **Contador de 8 bits** 
