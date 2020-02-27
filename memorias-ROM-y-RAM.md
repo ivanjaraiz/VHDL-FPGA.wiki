@@ -22,7 +22,6 @@ Pensamos en que debe definirse como un array de tipo std_logic_vector.
 
 En vhdl se hace asi: 
 
-Type memoria is array (0 to p-1) of std_logic_vector (m-1 downto 0);
+**Type memoria is array (0 to p-1) of std_logic_vector (m-1 downto 0);**
 
-
-
+![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/memoria.PNG)
