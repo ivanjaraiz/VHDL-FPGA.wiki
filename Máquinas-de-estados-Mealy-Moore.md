@@ -43,3 +43,10 @@ A continuación se muestra el diagrama conceptual de la máquina:
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/MapaConceptual_MaquinaMealy.png)
 
 A continuación el código vhdl: [Detector_Secuencia_mealy](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/detector_secuencia_011_mealy.vhd)
+
+
+***
+## Detector de secuencia 011 con máquina de moore
+
+En este caso la máquina se implementa con 3 procesos. 
+Por un lado, se tiene el diagrama de estados de la máquina del detector de secuencia, a continuación se muestra: 
