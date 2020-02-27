@@ -67,3 +67,8 @@ Se declara un tipo enumerado llamado estados, que contiene S0, S1, S2 y S3.
 La señales ns, ps se declaran igual. 
 
 La implementación se adjunta aquí: [detector](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/detector_secuencia_011_moore.vhd)
+
+
+***
+## Simulación máquina de estados Mealy con ModelSim. 
+
