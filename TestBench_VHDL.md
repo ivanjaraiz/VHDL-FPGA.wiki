@@ -31,7 +31,7 @@ Ejemplo:  TEST de sistema secuencial,
 **Contador de 8 bits** 
 
 
-
+[implementacion_contador_8bits](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/Test_contador_8bits.vhd)
 
 
 
