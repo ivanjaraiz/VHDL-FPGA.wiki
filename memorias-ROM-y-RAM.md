@@ -27,3 +27,8 @@ En vhdl se hace asi:
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/memoria.PNG)
 
 Una memoria tiene 'p' palabras de ancho 'm' y cada una de ellas contiene una colección de '0' y '1'
+
+***
+## Memorias ROM
+
+Importante destacar que la lectura de la ROM es combinacional, es decir, no depende del reloj.  
