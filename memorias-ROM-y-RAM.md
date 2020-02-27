@@ -32,3 +32,5 @@ Una memoria tiene 'p' palabras de ancho 'm' y cada una de ellas contiene una col
 ## Memorias ROM
 
 Importante destacar que la lectura de la ROM es combinacional, es decir, no depende del reloj.  
+
+[Implementacion_ROM](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/ROM_memory.vhd)
