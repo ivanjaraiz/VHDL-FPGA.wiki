@@ -17,8 +17,18 @@ Imaginar que tenemos un controlador de memoria. Pues podemos implementar dentro 
 Los valores a aplicar pueden ser fijos, generados aleatorios o tomando ficheros. 
 
 
+Ejemplo: **Test ALU 8 bits.** 
+
+Sabemos que un TestBench tiene la entidad vacia y una arquitectura asociada a la entidad. 
+Lo que se hace en la arquitectura es conectar la ALU y a los puertos de entrada y salida le conectamos 
+señales.  Estas señales son del mismo tipo que los puerto de la ALU. 
+
+Marcamos unos valores de 8 bits para sumar, y con la señal op le vamos marcando la operación a realizar. 
+**Este tipo de TEST se puede usar para Módulos auxiliares. **
 
 
+Ejemplo:  TEST de sistema secuencial,  
+**Contador de 8 bits** 
 
 
 
