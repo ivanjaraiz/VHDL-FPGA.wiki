@@ -35,6 +35,10 @@ Ejemplo:  TEST de sistema secuencial,
 
 [implementacion_contador_8bits](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/BloquesLogicos/Test_contador_8bits.vhd)
 
+En este banco de pruebas es fundamental manejar la señal de reloj y reset. 
+La señal clk se inicializa a '0', luego aplicamos la instrucción la generar el reloj. 
+Posteriormente, generamos la señal de enable. 
+y luego generamos un reset de 10ns, y lluego se pone a 0. 
 
 
 
