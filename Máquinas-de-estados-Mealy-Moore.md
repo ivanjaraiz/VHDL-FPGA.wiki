@@ -73,3 +73,5 @@ La implementación se adjunta aquí: [detector](https://github.com/ivanjaraiz/VH
 ## Simulación máquina de estados Mealy con ModelSim. 
 
 ![](https://github.com/ivanjaraiz/VHDL-FPGA/blob/master/Imagenes/Simulaci%C3%B3nMaquinaMealy.PNG)
+
+Importante, la posición de los paramétros en el DUT del testbench debe ser la misma que la entidad. Para que coicida la señal con el nombre de la señal. 
