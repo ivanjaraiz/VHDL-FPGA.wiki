@@ -43,3 +43,5 @@ Existen memorias RAM de doble puerto.
 Las memorias RAM no tienen reset!
 
 En la implementación que se hace la memoria es síncrona, es decir, con el flanco de subida de la señal de reloj se pone el dato. La lectura es Asíncrona, es decir, se lee nada más poner la dirección en el puerto de direcciones. 
+
+La parte de lectura queda fuera del process!! es decir, es asíncrona. 
